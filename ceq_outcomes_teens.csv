@@ -1,0 +1,501 @@
+student_id,attendance_rate,assessment_average,readiness_score,ceq_outcome
+T0001,90.28,75.33,79.82,Borderline
+T0002,88.89,74.78,79.01,Borderline
+T0003,66.67,55.0,58.5,Not Recommended
+T0004,88.89,75.44,79.47,Borderline
+T0005,58.33,56.22,56.85,Not Recommended
+T0006,86.11,73.22,77.09,Borderline
+T0007,83.33,76.67,78.67,Borderline
+T0008,77.78,76.89,77.16,Borderline
+T0009,95.83,91.11,92.53,Recommended
+T0010,80.56,75.11,76.74,Borderline
+T0011,97.22,89.11,91.54,Recommended
+T0012,65.28,62.67,63.45,Not Recommended
+T0013,81.94,71.22,74.44,Borderline
+T0014,97.22,90.89,92.79,Recommended
+T0015,81.94,76.33,78.01,Borderline
+T0016,87.5,74.11,78.13,Borderline
+T0017,90.28,74.11,78.96,Borderline
+T0018,95.83,88.11,90.43,Recommended
+T0019,93.06,89.33,90.45,Recommended
+T0020,91.67,89.67,90.27,Recommended
+T0021,84.72,72.78,76.36,Borderline
+T0022,93.06,91.33,91.85,Recommended
+T0023,94.44,73.67,79.9,Borderline
+T0024,58.33,62.11,60.98,Not Recommended
+T0025,80.56,70.78,73.71,Borderline
+T0026,86.11,72.44,76.54,Borderline
+T0027,86.11,74.67,78.1,Borderline
+T0028,90.28,77.11,81.06,Borderline
+T0029,81.94,74.78,76.93,Borderline
+T0030,91.67,73.78,79.15,Borderline
+T0031,87.5,76.11,79.53,Borderline
+T0032,86.11,71.78,76.08,Borderline
+T0033,95.83,87.33,89.88,Recommended
+T0034,90.28,76.22,80.44,Borderline
+T0035,93.06,85.0,87.42,Recommended
+T0036,73.61,54.22,60.04,Not Recommended
+T0037,55.56,55.22,55.32,Not Recommended
+T0038,62.5,58.22,59.5,Not Recommended
+T0039,87.5,72.44,76.96,Borderline
+T0040,63.89,59.11,60.54,Not Recommended
+T0041,94.44,90.33,91.56,Recommended
+T0042,65.28,57.33,59.71,Not Recommended
+T0043,91.67,89.0,89.8,Recommended
+T0044,98.61,92.0,93.98,Recommended
+T0045,95.83,89.56,91.44,Recommended
+T0046,88.89,74.33,78.7,Borderline
+T0047,97.22,90.33,92.4,Recommended
+T0048,93.06,91.67,92.09,Recommended
+T0049,91.67,93.0,92.6,Recommended
+T0050,88.89,76.11,79.94,Borderline
+T0051,95.83,87.89,90.27,Recommended
+T0052,84.72,74.44,77.52,Borderline
+T0053,76.39,49.11,57.29,Not Recommended
+T0054,63.89,62.56,62.96,Not Recommended
+T0055,87.5,72.0,76.65,Borderline
+T0056,93.06,89.89,90.84,Recommended
+T0057,83.33,77.11,78.98,Borderline
+T0058,84.72,71.78,75.66,Borderline
+T0059,91.67,90.11,90.58,Recommended
+T0060,86.11,77.67,80.2,Borderline
+T0061,79.17,74.11,75.63,Borderline
+T0062,86.11,90.22,88.99,Recommended
+T0063,87.5,74.44,78.36,Borderline
+T0064,79.17,72.22,74.3,Borderline
+T0065,81.94,75.0,77.08,Borderline
+T0066,56.94,54.11,54.96,Not Recommended
+T0067,95.83,88.11,90.43,Recommended
+T0068,62.5,54.78,57.1,Not Recommended
+T0069,83.33,76.0,78.2,Borderline
+T0070,98.61,89.33,92.11,Recommended
+T0071,84.72,73.67,76.98,Borderline
+T0072,94.44,88.33,90.16,Recommended
+T0073,88.89,75.33,79.4,Borderline
+T0074,93.06,74.78,80.26,Borderline
+T0075,87.5,89.44,88.86,Recommended
+T0076,61.11,57.56,58.62,Not Recommended
+T0077,87.5,71.0,75.95,Borderline
+T0078,94.44,87.78,89.78,Recommended
+T0079,87.5,73.11,77.43,Borderline
+T0080,95.83,91.33,92.68,Recommended
+T0081,70.83,56.78,60.99,Not Recommended
+T0082,94.44,88.33,90.16,Recommended
+T0083,63.89,55.56,58.06,Not Recommended
+T0084,86.11,74.56,78.03,Borderline
+T0085,98.61,87.78,91.03,Recommended
+T0086,81.94,70.67,74.05,Borderline
+T0087,91.67,75.56,80.39,Borderline
+T0088,83.33,72.89,76.02,Borderline
+T0089,87.5,73.22,77.5,Borderline
+T0090,88.89,76.0,79.87,Borderline
+T0091,95.83,87.67,90.12,Recommended
+T0092,61.11,61.0,61.03,Not Recommended
+T0093,80.56,75.44,76.98,Borderline
+T0094,84.72,71.89,75.74,Borderline
+T0095,70.83,53.78,58.9,Not Recommended
+T0096,72.22,53.0,58.77,Not Recommended
+T0097,59.72,54.67,56.18,Not Recommended
+T0098,76.39,58.22,63.67,Not Recommended
+T0099,93.06,88.0,89.52,Recommended
+T0100,55.56,55.56,55.56,Not Recommended
+T0101,83.33,75.11,77.58,Borderline
+T0102,94.44,75.0,80.83,Borderline
+T0103,95.83,89.44,91.36,Recommended
+T0104,73.61,57.78,62.53,Not Recommended
+T0105,75.0,76.78,76.25,Borderline
+T0106,98.61,89.11,91.96,Recommended
+T0107,86.11,75.0,78.33,Borderline
+T0108,80.56,75.22,76.82,Borderline
+T0109,98.61,88.33,91.41,Recommended
+T0110,63.89,55.67,58.14,Not Recommended
+T0111,93.06,87.0,88.82,Recommended
+T0112,88.89,86.89,87.49,Recommended
+T0113,88.89,88.33,88.5,Recommended
+T0114,54.17,54.56,54.44,Not Recommended
+T0115,75.0,55.22,61.15,Not Recommended
+T0116,61.11,57.11,58.31,Not Recommended
+T0117,97.22,90.0,92.17,Recommended
+T0118,86.11,78.44,80.74,Borderline
+T0119,80.56,75.78,77.21,Borderline
+T0120,47.22,58.78,55.31,Not Recommended
+T0121,84.72,74.67,77.68,Borderline
+T0122,76.39,72.22,73.47,Borderline
+T0123,87.5,75.67,79.22,Borderline
+T0124,91.67,72.67,78.37,Borderline
+T0125,90.28,76.11,80.36,Borderline
+T0126,88.89,75.67,79.64,Borderline
+T0127,91.67,86.11,87.78,Recommended
+T0128,81.94,73.44,75.99,Borderline
+T0129,73.61,73.22,73.34,Borderline
+T0130,90.28,89.44,89.69,Recommended
+T0131,90.28,90.0,90.08,Recommended
+T0132,93.06,86.22,88.27,Recommended
+T0133,80.56,73.0,75.27,Borderline
+T0134,94.44,74.33,80.36,Borderline
+T0135,84.72,74.33,77.45,Borderline
+T0136,75.0,55.0,61.0,Not Recommended
+T0137,93.06,74.33,79.95,Borderline
+T0138,94.44,74.22,80.29,Borderline
+T0139,81.94,75.11,77.16,Borderline
+T0140,87.5,72.78,77.2,Borderline
+T0141,87.5,90.78,89.8,Recommended
+T0142,83.33,78.11,79.68,Borderline
+T0143,91.67,76.44,81.01,Borderline
+T0144,100.0,89.22,92.45,Recommended
+T0145,87.5,72.89,77.27,Borderline
+T0146,84.72,73.78,77.06,Borderline
+T0147,86.11,73.0,76.93,Borderline
+T0148,90.28,90.0,90.08,Recommended
+T0149,88.89,91.22,90.52,Recommended
+T0150,93.06,90.44,91.23,Recommended
+T0151,98.61,91.0,93.28,Recommended
+T0152,87.5,73.78,77.9,Borderline
+T0153,72.22,77.67,76.04,Borderline
+T0154,86.11,90.56,89.22,Recommended
+T0155,86.11,73.56,77.32,Borderline
+T0156,84.72,72.56,76.21,Borderline
+T0157,93.06,91.67,92.09,Recommended
+T0158,65.28,60.89,62.21,Not Recommended
+T0159,86.11,73.67,77.4,Borderline
+T0160,81.94,75.89,77.7,Borderline
+T0161,95.83,87.89,90.27,Recommended
+T0162,94.44,87.22,89.39,Recommended
+T0163,90.28,75.33,79.82,Borderline
+T0164,72.22,75.22,74.32,Borderline
+T0165,76.39,72.89,73.94,Borderline
+T0166,90.28,87.11,88.06,Recommended
+T0167,98.61,87.33,90.71,Recommended
+T0168,91.67,78.22,82.26,Borderline
+T0169,87.5,74.67,78.52,Borderline
+T0170,84.72,75.11,77.99,Borderline
+T0171,61.11,60.33,60.56,Not Recommended
+T0172,95.83,92.0,93.15,Recommended
+T0173,87.5,72.89,77.27,Borderline
+T0174,83.33,72.22,75.55,Borderline
+T0175,79.17,76.78,77.5,Borderline
+T0176,88.89,73.44,78.07,Borderline
+T0177,77.78,57.44,63.54,Not Recommended
+T0178,93.06,88.33,89.75,Recommended
+T0179,83.33,78.0,79.6,Borderline
+T0180,80.56,72.89,75.19,Borderline
+T0181,83.33,91.56,89.09,Recommended
+T0182,91.67,88.22,89.26,Recommended
+T0183,94.44,89.78,91.18,Recommended
+T0184,93.06,90.33,91.15,Recommended
+T0185,88.89,90.0,89.67,Recommended
+T0186,91.67,89.0,89.8,Recommended
+T0187,90.28,88.67,89.15,Recommended
+T0188,84.72,77.56,79.71,Borderline
+T0189,84.72,75.67,78.39,Borderline
+T0190,65.28,59.44,61.19,Not Recommended
+T0191,94.44,75.44,81.14,Borderline
+T0192,80.56,78.56,79.16,Borderline
+T0193,90.28,77.33,81.21,Borderline
+T0194,88.89,72.56,77.46,Borderline
+T0195,97.22,86.89,89.99,Recommended
+T0196,94.44,91.78,92.58,Recommended
+T0197,93.06,74.0,79.72,Borderline
+T0198,66.67,54.67,58.27,Not Recommended
+T0199,81.94,76.67,78.25,Borderline
+T0200,62.5,60.89,61.37,Not Recommended
+T0201,81.94,74.67,76.85,Borderline
+T0202,90.28,75.67,80.05,Borderline
+T0203,79.17,60.67,66.22,Not Recommended
+T0204,86.11,72.22,76.39,Borderline
+T0205,90.28,77.11,81.06,Borderline
+T0206,86.11,74.33,77.86,Borderline
+T0207,79.17,70.33,72.98,Borderline
+T0208,86.11,73.89,77.56,Borderline
+T0209,80.56,77.89,78.69,Borderline
+T0210,94.44,89.33,90.86,Recommended
+T0211,75.0,75.56,75.39,Borderline
+T0212,91.67,73.78,79.15,Borderline
+T0213,80.56,76.11,77.44,Borderline
+T0214,79.17,75.22,76.4,Borderline
+T0215,63.89,58.89,60.39,Not Recommended
+T0216,86.11,74.56,78.03,Borderline
+T0217,86.11,73.56,77.32,Borderline
+T0218,94.44,90.67,91.8,Recommended
+T0219,93.06,75.33,80.65,Borderline
+T0220,81.94,75.78,77.63,Borderline
+T0221,70.83,51.0,56.95,Not Recommended
+T0222,97.22,88.89,91.39,Recommended
+T0223,58.33,59.11,58.88,Not Recommended
+T0224,97.22,89.67,91.94,Recommended
+T0225,83.33,73.78,76.64,Borderline
+T0226,90.28,90.22,90.24,Recommended
+T0227,86.11,77.56,80.12,Borderline
+T0228,65.28,52.89,56.61,Not Recommended
+T0229,94.44,87.11,89.31,Recommended
+T0230,84.72,75.89,78.54,Borderline
+T0231,68.06,56.67,60.09,Not Recommended
+T0232,90.28,86.44,87.59,Recommended
+T0233,72.22,55.67,60.64,Not Recommended
+T0234,93.06,73.67,79.49,Borderline
+T0235,91.67,75.89,80.62,Borderline
+T0236,94.44,90.89,91.96,Recommended
+T0237,87.5,72.11,76.73,Borderline
+T0238,93.06,88.33,89.75,Recommended
+T0239,100.0,90.56,93.39,Recommended
+T0240,84.72,73.78,77.06,Borderline
+T0241,91.67,73.67,79.07,Borderline
+T0242,87.5,78.0,80.85,Borderline
+T0243,84.72,71.44,75.42,Borderline
+T0244,95.83,74.78,81.1,Borderline
+T0245,87.5,74.67,78.52,Borderline
+T0246,51.39,51.56,51.51,Not Recommended
+T0247,73.61,58.11,62.76,Not Recommended
+T0248,93.06,74.78,80.26,Borderline
+T0249,97.22,89.89,92.09,Recommended
+T0250,62.5,59.0,60.05,Not Recommended
+T0251,76.39,71.33,72.85,Borderline
+T0252,73.61,51.44,58.09,Not Recommended
+T0253,73.61,70.89,71.71,Borderline
+T0254,70.83,54.22,59.2,Not Recommended
+T0255,97.22,88.33,91.0,Recommended
+T0256,97.22,87.33,90.3,Recommended
+T0257,88.89,70.78,76.21,Borderline
+T0258,88.89,84.67,85.94,Recommended
+T0259,79.17,74.0,75.55,Borderline
+T0260,86.11,72.78,76.78,Borderline
+T0261,86.11,74.78,78.18,Borderline
+T0262,87.5,75.78,79.3,Borderline
+T0263,61.11,55.22,56.99,Not Recommended
+T0264,90.28,75.44,79.89,Borderline
+T0265,83.33,77.78,79.44,Borderline
+T0266,88.89,89.11,89.04,Recommended
+T0267,93.06,89.78,90.76,Recommended
+T0268,87.5,89.44,88.86,Recommended
+T0269,91.67,76.11,80.78,Borderline
+T0270,77.78,77.22,77.39,Borderline
+T0271,91.67,74.44,79.61,Borderline
+T0272,94.44,88.56,90.32,Recommended
+T0273,83.33,75.78,78.04,Borderline
+T0274,90.28,76.0,80.28,Borderline
+T0275,88.89,79.0,81.97,Borderline
+T0276,84.72,72.67,76.28,Borderline
+T0277,91.67,87.33,88.63,Recommended
+T0278,59.72,58.56,58.91,Not Recommended
+T0279,77.78,75.22,75.99,Borderline
+T0280,86.11,88.33,87.66,Recommended
+T0281,70.83,61.89,64.57,Not Recommended
+T0282,91.67,89.78,90.35,Recommended
+T0283,63.89,57.44,59.38,Not Recommended
+T0284,84.72,76.0,78.62,Borderline
+T0285,79.17,74.56,75.94,Borderline
+T0286,83.33,76.0,78.2,Borderline
+T0287,81.94,72.11,75.06,Borderline
+T0288,83.33,75.33,77.73,Borderline
+T0289,95.83,72.22,79.3,Borderline
+T0290,97.22,90.22,92.32,Recommended
+T0291,88.89,73.56,78.16,Borderline
+T0292,75.0,72.78,73.45,Borderline
+T0293,95.83,86.89,89.57,Recommended
+T0294,95.83,90.67,92.22,Recommended
+T0295,91.67,72.22,78.05,Borderline
+T0296,93.06,88.78,90.06,Recommended
+T0297,87.5,73.22,77.5,Borderline
+T0298,94.44,89.33,90.86,Recommended
+T0299,66.67,57.89,60.52,Not Recommended
+T0300,76.39,56.78,62.66,Not Recommended
+T0301,88.89,73.22,77.92,Borderline
+T0302,83.33,73.67,76.57,Borderline
+T0303,84.72,77.89,79.94,Borderline
+T0304,88.89,74.11,78.54,Borderline
+T0305,88.89,74.44,78.77,Borderline
+T0306,81.94,70.44,73.89,Borderline
+T0307,91.67,74.0,79.3,Borderline
+T0308,91.67,75.44,80.31,Borderline
+T0309,98.61,87.33,90.71,Recommended
+T0310,83.33,80.22,81.15,Borderline
+T0311,80.56,76.22,77.52,Borderline
+T0312,93.06,75.89,81.04,Borderline
+T0313,61.11,57.67,58.7,Not Recommended
+T0314,84.72,74.11,77.29,Borderline
+T0315,81.94,70.22,73.74,Borderline
+T0316,94.44,88.0,89.93,Recommended
+T0317,93.06,88.56,89.91,Recommended
+T0318,97.22,87.44,90.37,Recommended
+T0319,81.94,72.33,75.21,Borderline
+T0320,79.17,73.0,74.85,Borderline
+T0321,88.89,74.67,78.94,Borderline
+T0322,86.11,73.56,77.32,Borderline
+T0323,90.28,74.44,79.19,Borderline
+T0324,80.56,72.44,74.88,Borderline
+T0325,90.28,89.89,90.01,Recommended
+T0326,97.22,88.44,91.07,Recommended
+T0327,88.89,72.56,77.46,Borderline
+T0328,88.89,74.56,78.86,Borderline
+T0329,61.11,60.78,60.88,Not Recommended
+T0330,93.06,73.78,79.56,Borderline
+T0331,93.06,76.78,81.66,Borderline
+T0332,91.67,73.56,78.99,Borderline
+T0333,84.72,91.33,89.35,Recommended
+T0334,90.28,75.33,79.82,Borderline
+T0335,87.5,76.56,79.84,Borderline
+T0336,95.83,88.89,90.97,Recommended
+T0337,79.17,73.67,75.32,Borderline
+T0338,62.5,55.67,57.72,Not Recommended
+T0339,61.11,54.56,56.52,Not Recommended
+T0340,79.17,76.11,77.03,Borderline
+T0341,79.17,76.22,77.1,Borderline
+T0342,87.5,71.78,76.5,Borderline
+T0343,94.44,87.0,89.23,Recommended
+T0344,94.44,89.11,90.71,Recommended
+T0345,88.89,76.22,80.02,Borderline
+T0346,84.72,87.0,86.32,Recommended
+T0347,94.44,75.0,80.83,Borderline
+T0348,83.33,73.44,76.41,Borderline
+T0349,91.67,76.0,80.7,Borderline
+T0350,88.89,73.44,78.07,Borderline
+T0351,84.72,72.44,76.12,Borderline
+T0352,84.72,76.67,79.08,Borderline
+T0353,61.11,52.56,55.12,Not Recommended
+T0354,55.56,57.0,56.57,Not Recommended
+T0355,94.44,85.33,88.06,Recommended
+T0356,94.44,89.78,91.18,Recommended
+T0357,91.67,85.67,87.47,Recommended
+T0358,95.83,89.33,91.28,Recommended
+T0359,58.33,59.22,58.95,Not Recommended
+T0360,81.94,72.44,75.29,Borderline
+T0361,56.94,61.44,60.09,Not Recommended
+T0362,65.28,55.56,58.48,Not Recommended
+T0363,86.11,74.33,77.86,Borderline
+T0364,95.83,90.22,91.9,Recommended
+T0365,84.72,73.78,77.06,Borderline
+T0366,75.0,73.89,74.22,Borderline
+T0367,81.94,73.67,76.15,Borderline
+T0368,93.06,72.89,78.94,Borderline
+T0369,84.72,73.89,77.14,Borderline
+T0370,84.72,76.22,78.77,Borderline
+T0371,88.89,70.56,76.06,Borderline
+T0372,93.06,91.33,91.85,Recommended
+T0373,81.94,75.11,77.16,Borderline
+T0374,87.5,76.0,79.45,Borderline
+T0375,97.22,90.78,92.71,Recommended
+T0376,87.5,86.44,86.76,Recommended
+T0377,90.28,89.89,90.01,Recommended
+T0378,97.22,87.67,90.54,Recommended
+T0379,80.56,77.78,78.61,Borderline
+T0380,81.94,76.56,78.17,Borderline
+T0381,87.5,73.56,77.74,Borderline
+T0382,83.33,76.67,78.67,Borderline
+T0383,75.0,73.56,73.99,Borderline
+T0384,90.28,75.89,80.21,Borderline
+T0385,86.11,87.67,87.2,Recommended
+T0386,83.33,74.0,76.8,Borderline
+T0387,52.78,61.11,58.61,Not Recommended
+T0388,81.94,75.0,77.08,Borderline
+T0389,83.33,73.56,76.49,Borderline
+T0390,83.33,73.78,76.64,Borderline
+T0391,88.89,74.22,78.62,Borderline
+T0392,86.11,87.11,86.81,Recommended
+T0393,91.67,71.89,77.82,Borderline
+T0394,80.56,76.11,77.44,Borderline
+T0395,90.28,75.89,80.21,Borderline
+T0396,87.5,86.89,87.07,Recommended
+T0397,58.33,56.0,56.7,Not Recommended
+T0398,95.83,86.78,89.49,Recommended
+T0399,88.89,89.0,88.97,Recommended
+T0400,62.5,59.11,60.13,Not Recommended
+T0401,86.11,87.22,86.89,Recommended
+T0402,70.83,53.89,58.97,Not Recommended
+T0403,91.67,89.56,90.19,Recommended
+T0404,73.61,54.67,60.35,Not Recommended
+T0405,94.44,88.78,90.48,Recommended
+T0406,84.72,74.0,77.22,Borderline
+T0407,83.33,76.67,78.67,Borderline
+T0408,47.22,57.33,54.3,Not Recommended
+T0409,84.72,76.78,79.16,Borderline
+T0410,68.06,74.11,72.29,Borderline
+T0411,84.72,73.78,77.06,Borderline
+T0412,77.78,76.78,77.08,Borderline
+T0413,50.0,58.67,56.07,Not Recommended
+T0414,70.83,57.0,61.15,Not Recommended
+T0415,84.72,74.89,77.84,Borderline
+T0416,83.33,75.78,78.04,Borderline
+T0417,86.11,73.33,77.16,Borderline
+T0418,97.22,90.89,92.79,Recommended
+T0419,59.72,58.0,58.52,Not Recommended
+T0420,87.5,87.67,87.62,Recommended
+T0421,94.44,75.78,81.38,Borderline
+T0422,68.06,60.22,62.57,Not Recommended
+T0423,90.28,75.22,79.74,Borderline
+T0424,79.17,52.33,60.38,Not Recommended
+T0425,87.5,54.33,64.28,Not Recommended
+T0426,94.44,90.33,91.56,Recommended
+T0427,83.33,77.44,79.21,Borderline
+T0428,87.5,77.22,80.3,Borderline
+T0429,95.83,87.67,90.12,Recommended
+T0430,94.44,87.89,89.85,Recommended
+T0431,86.11,72.22,76.39,Borderline
+T0432,77.78,73.11,74.51,Borderline
+T0433,90.28,87.0,87.98,Recommended
+T0434,97.22,85.78,89.21,Recommended
+T0435,87.5,77.78,80.7,Borderline
+T0436,97.22,91.22,93.02,Recommended
+T0437,70.83,55.44,60.06,Not Recommended
+T0438,88.89,76.44,80.18,Borderline
+T0439,95.83,86.67,89.42,Recommended
+T0440,87.5,75.67,79.22,Borderline
+T0441,84.72,71.78,75.66,Borderline
+T0442,81.94,71.33,74.51,Borderline
+T0443,95.83,88.33,90.58,Recommended
+T0444,91.67,73.11,78.68,Borderline
+T0445,80.56,70.33,73.4,Borderline
+T0446,77.78,77.44,77.54,Borderline
+T0447,77.78,73.22,74.59,Borderline
+T0448,86.11,75.11,78.41,Borderline
+T0449,70.83,58.44,62.16,Not Recommended
+T0450,84.72,74.11,77.29,Borderline
+T0451,87.5,74.56,78.44,Borderline
+T0452,88.89,72.44,77.38,Borderline
+T0453,63.89,59.56,60.86,Not Recommended
+T0454,56.94,58.44,57.99,Not Recommended
+T0455,98.61,88.89,91.81,Recommended
+T0456,73.61,59.67,63.85,Not Recommended
+T0457,87.5,76.89,80.07,Borderline
+T0458,88.89,76.67,80.34,Borderline
+T0459,58.33,59.0,58.8,Not Recommended
+T0460,83.33,75.0,77.5,Borderline
+T0461,83.33,77.11,78.98,Borderline
+T0462,69.44,57.33,60.96,Not Recommended
+T0463,73.61,58.78,63.23,Not Recommended
+T0464,77.78,76.78,77.08,Borderline
+T0465,86.11,77.33,79.96,Borderline
+T0466,94.44,88.67,90.4,Recommended
+T0467,84.72,74.44,77.52,Borderline
+T0468,94.44,91.11,92.11,Recommended
+T0469,73.61,57.11,62.06,Not Recommended
+T0470,83.33,72.44,75.71,Borderline
+T0471,76.39,59.33,64.45,Not Recommended
+T0472,75.0,73.44,73.91,Borderline
+T0473,86.11,85.56,85.72,Recommended
+T0474,83.33,74.89,77.42,Borderline
+T0475,77.78,52.56,60.13,Not Recommended
+T0476,93.06,86.22,88.27,Recommended
+T0477,54.17,59.89,58.17,Not Recommended
+T0478,98.61,89.56,92.28,Recommended
+T0479,81.94,76.0,77.78,Borderline
+T0480,83.33,60.11,67.08,Not Recommended
+T0481,83.33,73.0,76.1,Borderline
+T0482,80.56,59.67,65.94,Not Recommended
+T0483,65.28,59.44,61.19,Not Recommended
+T0484,63.89,61.56,62.26,Not Recommended
+T0485,88.89,76.0,79.87,Borderline
+T0486,65.28,57.56,59.88,Not Recommended
+T0487,77.78,57.78,63.78,Not Recommended
+T0488,100.0,91.11,93.78,Recommended
+T0489,80.56,72.0,74.57,Borderline
+T0490,93.06,88.44,89.83,Recommended
+T0491,93.06,75.11,80.5,Borderline
+T0492,88.89,73.89,78.39,Borderline
+T0493,91.67,88.56,89.49,Recommended
+T0494,91.67,71.33,77.43,Borderline
+T0495,90.28,73.22,78.34,Borderline
+T0496,90.28,73.56,78.58,Borderline
+T0497,88.89,72.56,77.46,Borderline
+T0498,95.83,89.89,91.67,Recommended
+T0499,98.61,89.56,92.28,Recommended
+T0500,94.44,89.11,90.71,Recommended

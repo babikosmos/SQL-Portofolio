@@ -1,0 +1,501 @@
+student_id,student_name,total_meetings,present,late,absent,attendance_rate,avg_unit_test,avg_presentation,average_mock,overall_score,ceq_recommendation
+S0001,Dimas Putri,44,37,5,2,84.1,53.7,68.0,0.0,51.9,Not Recommended
+S0002,Evelyn Kurniawan,53,52,0,1,98.1,64.3,72.5,70.0,73.8,Borderline
+S0003,Citra Wibowo,47,34,8,5,72.3,67.7,76.8,0.0,56.9,Not Recommended
+S0004,Grace Saputra,54,53,1,0,98.1,58.7,81.5,0.0,59.4,Not Recommended
+S0005,Grace Kurniawan,42,38,0,4,90.5,73.7,63.2,0.0,60.2,Not Recommended
+S0006,Harry Hartono,41,41,0,0,100.0,57.7,61.0,0.0,55.3,Not Recommended
+S0007,Yasmin Siregar,58,57,0,1,98.3,78.3,77.8,0.0,66.5,Borderline
+S0008,Isabella Santoso,45,36,8,1,80.0,76.0,67.8,0.0,60.0,Not Recommended
+S0009,Maya Wijaya,54,40,10,4,74.1,68.7,62.2,0.0,54.7,Not Recommended
+S0010,Zidan Putri,46,43,3,0,93.5,66.7,72.0,0.0,59.8,Not Recommended
+S0011,Maya Wijaya,42,37,3,2,88.1,77.0,62.8,0.0,61.0,Not Recommended
+S0012,Tiffany Lestari,41,35,1,5,85.4,84.0,71.0,0.0,64.9,Not Recommended
+S0013,Citra Putri,56,52,3,1,92.9,81.7,73.8,71.2,80.3,Recommended
+S0014,Citra Manurung,58,41,17,0,70.7,73.7,68.0,0.0,57.2,Not Recommended
+S0015,Olivia Setiawan,54,46,0,8,85.2,56.3,71.0,0.0,53.8,Not Recommended
+S0016,Grace Setiawan,52,44,0,8,84.6,92.0,91.8,0.0,72.1,Borderline
+S0017,Citra Wibowo,46,41,0,5,89.1,63.3,65.5,0.0,56.2,Not Recommended
+S0018,Harry Santoso,41,34,5,2,82.9,87.0,73.0,86.8,83.3,Borderline
+S0019,William Pratama,42,37,0,5,88.1,79.3,53.8,0.0,60.1,Not Recommended
+S0020,Harry Manurung,42,36,0,6,85.7,65.3,80.0,0.0,59.3,Not Recommended
+S0021,Citra Saputra,49,47,0,2,95.9,69.0,61.5,0.0,59.1,Not Recommended
+S0022,Umar Hartono,44,42,2,0,95.5,67.7,68.2,68.8,73.6,Borderline
+S0023,Isabella Santoso,60,55,2,3,91.7,63.7,68.0,0.0,57.4,Not Recommended
+S0024,Isabella Kurniawan,52,50,1,1,96.2,51.3,74.5,0.0,54.7,Not Recommended
+S0025,Leo Saputra,52,38,10,4,73.1,67.3,76.5,0.0,56.8,Not Recommended
+S0026,Yasmin Putri,57,43,10,4,75.4,73.7,81.0,0.0,60.8,Not Recommended
+S0027,Zidan Setiawan,51,38,2,11,74.5,75.7,81.2,0.0,61.4,Not Recommended
+S0028,Maya Wibowo,57,51,4,2,89.5,81.3,77.0,0.0,65.8,Borderline
+S0029,Aisyah Setiawan,44,41,1,2,93.2,77.7,62.0,0.0,62.1,Not Recommended
+S0030,Yasmin Tan,40,40,0,0,100.0,61.3,63.8,0.0,57.3,Not Recommended
+S0031,Nathan Santoso,49,48,1,0,98.0,66.7,75.2,0.0,61.3,Not Recommended
+S0032,Isabella Pratama,57,51,6,0,89.5,74.7,72.0,85.0,79.2,Recommended
+S0033,Jason Manurung,47,39,7,1,83.0,87.3,76.2,0.0,66.8,Borderline
+S0034,Evelyn Lim,51,39,4,8,76.5,71.3,64.0,82.0,73.0,Borderline
+S0035,Aisyah Wibowo,46,46,0,0,100.0,76.3,71.5,0.0,64.8,Not Recommended
+S0036,Leo Lestari,41,40,1,0,97.6,67.7,61.8,0.0,59.0,Not Recommended
+S0037,Samuel Wijaya,59,41,7,11,69.5,54.7,60.0,72.8,62.3,Not Recommended
+S0038,Yasmin Pratama,46,33,1,12,71.7,76.7,74.2,0.0,59.9,Not Recommended
+S0039,Rachel Santoso,59,42,14,3,71.2,78.0,59.5,73.8,72.1,Not Recommended
+S0040,Nathan Saputra,59,42,7,10,71.2,73.7,65.2,0.0,56.8,Not Recommended
+S0041,William Tan,41,34,7,0,82.9,75.0,61.5,67.8,72.4,Borderline
+S0042,Olivia Lestari,47,38,0,9,80.9,75.7,67.5,0.0,60.0,Not Recommended
+S0043,Harry Wijaya,44,38,2,4,86.4,84.7,77.0,76.5,81.9,Recommended
+S0044,Harry Wibowo,47,42,4,1,89.4,62.0,60.2,0.0,54.7,Not Recommended
+S0045,Umar Putri,59,51,3,5,86.4,76.0,70.8,70.8,76.0,Recommended
+S0046,Citra Pratama,49,38,10,1,77.6,63.3,69.5,0.0,54.7,Not Recommended
+S0047,Grace Pratama,56,46,6,4,82.1,57.7,69.5,78.8,69.2,Borderline
+S0048,Peter Saputra,49,42,0,7,85.7,68.7,69.2,0.0,58.5,Not Recommended
+S0049,Dimas Setiawan,57,57,0,0,100.0,77.3,69.0,0.0,64.7,Not Recommended
+S0050,Olivia Manurung,60,55,4,1,91.7,67.7,63.0,0.0,58.0,Not Recommended
+S0051,Umar Wijaya,55,39,11,5,70.9,80.3,70.5,0.0,60.4,Not Recommended
+S0052,Zidan Manurung,60,54,6,0,90.0,61.7,80.2,0.0,58.7,Not Recommended
+S0053,Rachel Hartono,56,49,6,1,87.5,75.0,76.8,81.0,79.1,Recommended
+S0054,Olivia Saputra,53,41,4,8,77.4,67.0,71.0,0.0,56.5,Not Recommended
+S0055,Dimas Putri,52,41,8,3,78.8,81.0,57.5,0.0,59.7,Not Recommended
+S0056,Citra Lestari,55,45,3,7,81.8,58.3,57.5,0.0,51.2,Not Recommended
+S0057,Peter Saputra,49,38,7,4,77.6,86.0,77.8,71.8,79.8,Borderline
+S0058,Aisyah Gunawan,41,36,3,2,87.8,71.0,70.2,0.0,60.0,Not Recommended
+S0059,William Kurniawan,53,53,0,0,100.0,65.7,60.8,0.0,58.4,Not Recommended
+S0060,Evelyn Saputra,52,43,4,5,82.7,71.3,85.0,88.5,79.8,Borderline
+S0061,Xavier Pratama,46,37,1,8,80.4,80.3,56.2,0.0,59.4,Not Recommended
+S0062,Budi Wibowo,54,48,0,6,88.9,69.7,71.8,0.0,60.0,Not Recommended
+S0063,Farhan Putri,57,45,0,12,78.9,68.0,70.5,0.0,57.1,Not Recommended
+S0064,Citra Wibowo,48,45,0,3,93.8,57.7,71.8,0.0,56.2,Not Recommended
+S0065,Maya Wijaya,42,32,9,1,76.2,85.3,67.2,67.8,76.4,Borderline
+S0066,Budi Wibowo,57,45,7,5,78.9,82.0,78.8,0.0,64.3,Not Recommended
+S0067,Samuel Pratama,46,45,1,0,97.8,77.0,74.0,0.0,65.2,Borderline
+S0068,William Lim,49,34,6,9,69.4,69.0,67.5,0.0,55.0,Not Recommended
+S0069,Vania Setiawan,46,43,0,3,93.5,61.3,68.5,0.0,56.9,Not Recommended
+S0070,Aisyah Hartono,55,45,9,1,81.8,72.0,82.8,0.0,61.7,Not Recommended
+S0071,Rachel Saputra,46,38,3,5,82.6,67.3,75.2,0.0,58.5,Not Recommended
+S0072,Citra Lestari,57,49,4,4,86.0,87.7,75.2,0.0,67.3,Borderline
+S0073,Olivia Manurung,52,50,2,0,96.2,56.0,52.5,0.0,52.1,Not Recommended
+S0074,Zidan Setiawan,60,53,4,3,88.3,80.3,64.8,0.0,62.7,Not Recommended
+S0075,Jason Lestari,48,44,4,0,91.7,62.7,75.2,0.0,58.5,Not Recommended
+S0076,Dimas Lestari,55,52,0,3,94.5,55.3,71.5,0.0,55.3,Not Recommended
+S0077,Isabella Tan,55,48,3,4,87.3,68.0,86.8,0.0,62.0,Not Recommended
+S0078,Grace Setiawan,51,45,3,3,88.2,64.7,76.2,0.0,58.8,Not Recommended
+S0079,Isabella Lestari,41,37,1,3,90.2,74.7,65.2,87.5,78.5,Recommended
+S0080,Isabella Putri,44,30,4,10,68.2,72.3,57.5,0.0,54.1,Not Recommended
+S0081,Umar Tan,57,57,0,0,100.0,76.3,81.2,0.0,66.8,Borderline
+S0082,William Gunawan,49,38,3,8,77.6,53.0,67.2,0.0,50.2,Not Recommended
+S0083,William Lestari,50,42,6,2,84.0,72.3,51.8,0.0,56.1,Not Recommended
+S0084,Samuel Pratama,58,47,7,4,81.0,72.0,77.2,0.0,60.4,Not Recommended
+S0085,Jason Lim,57,49,4,4,86.0,71.3,62.0,0.0,58.1,Not Recommended
+S0086,Harry Setiawan,55,53,1,1,96.4,68.3,67.8,0.0,60.2,Not Recommended
+S0087,Nathan Wibowo,45,42,2,1,93.3,80.0,57.5,0.0,62.2,Not Recommended
+S0088,Zidan Siregar,45,33,11,1,73.3,74.0,80.2,0.0,60.3,Not Recommended
+S0089,Xavier Lestari,57,54,1,2,94.7,54.3,58.0,0.0,52.3,Not Recommended
+S0090,Xavier Siregar,57,40,16,1,70.2,62.3,73.2,0.0,53.6,Not Recommended
+S0091,Dimas Gunawan,41,41,0,0,100.0,72.7,65.5,75.2,77.2,Recommended
+S0092,Olivia Lim,41,40,0,1,97.6,76.3,53.8,71.2,75.0,Recommended
+S0093,Vania Saputra,53,41,10,2,77.4,63.3,78.8,0.0,56.6,Not Recommended
+S0094,Yasmin Tan,47,34,11,2,72.3,68.0,82.2,0.0,58.1,Not Recommended
+S0095,Vania Manurung,44,30,3,11,68.2,69.3,76.2,0.0,56.6,Not Recommended
+S0096,Isabella Santoso,56,53,2,1,94.6,87.0,75.0,0.0,68.7,Borderline
+S0097,Tiffany Gunawan,41,37,4,0,90.2,69.3,70.0,0.0,59.8,Not Recommended
+S0098,Nathan Wibowo,55,53,0,2,96.4,60.0,79.0,0.0,59.1,Not Recommended
+S0099,Grace Tan,40,36,4,0,90.0,69.7,78.0,0.0,61.5,Not Recommended
+S0100,Quinn Lestari,53,37,0,16,69.8,62.7,73.2,0.0,53.7,Not Recommended
+S0101,Xavier Setiawan,56,47,8,1,83.9,83.3,76.0,74.0,80.1,Borderline
+S0102,Vania Lestari,49,34,13,2,69.4,83.7,64.5,0.0,60.3,Not Recommended
+S0103,Dimas Kurniawan,45,32,1,12,71.1,73.7,61.0,0.0,55.9,Not Recommended
+S0104,Nathan Lim,56,43,3,10,76.8,73.3,47.0,0.0,54.1,Not Recommended
+S0105,Evelyn Saputra,46,41,4,1,89.1,59.3,86.8,0.0,58.9,Not Recommended
+S0106,Xavier Lestari,48,44,2,2,91.7,70.3,59.5,0.0,58.4,Not Recommended
+S0107,Maya Pratama,52,38,5,9,73.1,81.3,74.2,0.0,62.0,Not Recommended
+S0108,Nathan Siregar,52,50,2,0,96.2,62.7,82.2,83.2,77.4,Recommended
+S0109,Olivia Hartono,47,39,4,4,83.0,64.7,63.8,0.0,55.2,Not Recommended
+S0110,Peter Siregar,42,39,0,3,92.9,83.0,70.2,0.0,65.8,Borderline
+S0111,Jason Pratama,42,35,6,1,83.3,78.0,67.0,0.0,61.3,Not Recommended
+S0112,Citra Manurung,52,51,0,1,98.1,65.0,72.2,0.0,60.1,Not Recommended
+S0113,Zidan Saputra,60,42,5,13,70.0,66.3,59.2,64.2,65.2,Not Recommended
+S0114,Peter Wibowo,42,36,6,0,85.7,54.0,79.2,80.8,70.7,Borderline
+S0115,Samuel Saputra,53,47,4,2,88.7,78.3,66.8,0.0,62.4,Not Recommended
+S0116,Maya Saputra,43,38,0,5,88.4,64.7,61.8,86.2,73.2,Borderline
+S0117,Yasmin Manurung,47,38,9,0,80.9,94.0,87.5,0.0,71.3,Borderline
+S0118,Zidan Kurniawan,55,46,0,9,83.6,64.0,84.2,0.0,59.2,Not Recommended
+S0119,Harry Lestari,42,39,2,1,92.9,70.0,70.8,0.0,60.7,Not Recommended
+S0120,Vania Pratama,57,57,0,0,100.0,65.0,72.0,73.8,75.2,Recommended
+S0121,Tiffany Manurung,45,45,0,0,100.0,92.0,60.2,64.2,81.7,Recommended
+S0122,Olivia Lestari,40,31,9,0,77.5,78.0,58.2,0.0,58.3,Not Recommended
+S0123,Olivia Tan,44,42,2,0,95.5,75.0,68.2,67.8,76.3,Recommended
+S0124,Peter Setiawan,52,38,4,10,73.1,58.3,71.5,0.0,52.2,Not Recommended
+S0125,William Tan,45,40,1,4,88.9,70.0,48.2,0.0,55.4,Not Recommended
+S0126,Rachel Wijaya,58,52,5,1,89.7,73.3,53.0,0.0,57.9,Not Recommended
+S0127,William Santoso,57,49,6,2,86.0,72.0,62.0,0.0,58.4,Not Recommended
+S0128,Nathan Lim,44,42,2,0,95.5,68.0,62.0,0.0,58.7,Not Recommended
+S0129,Grace Manurung,42,37,5,0,88.1,73.3,51.2,0.0,57.2,Not Recommended
+S0130,William Putri,51,36,3,12,70.6,77.3,59.8,0.0,57.0,Not Recommended
+S0131,Leo Tan,53,44,1,8,83.0,70.3,78.8,0.0,60.5,Not Recommended
+S0132,Xavier Pratama,50,47,2,1,94.0,80.0,71.2,82.5,81.5,Recommended
+S0133,Isabella Gunawan,40,38,1,1,95.0,93.3,71.8,65.8,83.8,Recommended
+S0134,Vania Setiawan,54,52,0,2,96.3,64.3,62.2,0.0,57.4,Not Recommended
+S0135,Evelyn Wibowo,51,47,3,1,92.2,79.0,68.0,78.0,79.2,Recommended
+S0136,Samuel Setiawan,45,41,4,0,91.1,84.3,67.5,0.0,65.4,Borderline
+S0137,Evelyn Manurung,52,38,12,2,73.1,51.7,76.2,0.0,50.5,Not Recommended
+S0138,Maya Lim,59,50,3,6,84.7,68.3,67.2,0.0,57.7,Not Recommended
+S0139,Yasmin Lestari,42,30,4,8,71.4,77.7,73.2,0.0,60.0,Not Recommended
+S0140,Isabella Manurung,44,36,2,6,81.8,87.0,63.0,0.0,63.8,Not Recommended
+S0141,Rachel Putri,52,46,2,4,88.5,78.0,74.2,84.2,80.6,Recommended
+S0142,Yasmin Setiawan,43,31,0,12,72.1,79.7,63.5,0.0,59.0,Not Recommended
+S0143,Aisyah Wibowo,49,48,1,0,98.0,53.7,69.0,80.8,71.0,Borderline
+S0144,Vania Wijaya,48,36,2,10,75.0,78.7,72.2,75.0,75.9,Borderline
+S0145,Isabella Siregar,42,31,6,5,73.8,71.7,78.5,76.2,74.4,Not Recommended
+S0146,Xavier Kurniawan,54,54,0,0,100.0,73.3,62.8,0.0,61.9,Not Recommended
+S0147,Samuel Putri,43,30,1,12,69.8,63.7,65.2,0.0,52.5,Not Recommended
+S0148,Maya Kurniawan,51,37,9,5,72.5,70.0,74.2,0.0,57.3,Not Recommended
+S0149,Umar Saputra,59,51,6,2,86.4,69.3,59.2,71.8,71.2,Borderline
+S0150,Vania Wibowo,40,32,6,2,80.0,78.0,61.8,0.0,59.6,Not Recommended
+S0151,Leo Pratama,52,38,11,3,73.1,74.3,68.5,0.0,58.0,Not Recommended
+S0152,Quinn Setiawan,57,46,9,2,80.7,72.7,64.2,0.0,58.1,Not Recommended
+S0153,Peter Wijaya,56,44,10,2,78.6,71.3,62.2,0.0,56.7,Not Recommended
+S0154,William Santoso,52,41,2,9,78.8,73.3,79.0,75.5,76.0,Borderline
+S0155,Umar Tan,48,42,2,4,87.5,56.0,61.5,0.0,52.2,Not Recommended
+S0156,Olivia Gunawan,55,42,1,12,76.4,79.3,55.2,87.2,75.5,Borderline
+S0157,Harry Manurung,45,37,4,4,82.2,53.7,80.5,0.0,54.0,Not Recommended
+S0158,Yasmin Hartono,53,46,7,0,86.8,79.7,63.5,67.0,75.3,Recommended
+S0159,Kayla Putri,42,34,4,4,81.0,72.0,69.0,0.0,58.8,Not Recommended
+S0160,Grace Lim,47,47,0,0,100.0,80.0,64.5,65.0,77.9,Recommended
+S0161,William Lestari,54,40,2,12,74.1,61.7,65.0,0.0,52.5,Not Recommended
+S0162,Grace Wijaya,49,34,12,3,69.4,70.7,80.2,0.0,58.2,Not Recommended
+S0163,Rachel Siregar,50,47,2,1,94.0,63.7,85.5,70.0,75.4,Recommended
+S0164,William Hartono,54,47,6,1,87.0,50.3,60.2,0.0,49.6,Not Recommended
+S0165,Harry Gunawan,60,46,4,10,76.7,66.0,63.0,0.0,54.3,Not Recommended
+S0166,Samuel Lim,50,41,7,2,82.0,71.7,73.8,0.0,59.8,Not Recommended
+S0167,Nathan Kurniawan,50,40,6,4,80.0,69.7,68.8,0.0,57.6,Not Recommended
+S0168,Olivia Tan,50,44,5,1,88.0,89.0,70.8,70.5,81.5,Recommended
+S0169,Xavier Saputra,60,57,1,2,95.0,57.3,61.8,0.0,54.3,Not Recommended
+S0170,Yasmin Kurniawan,50,47,2,1,94.0,71.3,76.8,0.0,62.7,Not Recommended
+S0171,Peter Tan,52,47,0,5,90.4,67.3,91.0,77.0,78.6,Recommended
+S0172,Tiffany Tan,58,46,9,3,79.3,48.7,60.5,0.0,47.4,Not Recommended
+S0173,Leo Santoso,57,44,10,3,77.2,70.7,66.8,75.0,72.1,Borderline
+S0174,Evelyn Tan,57,39,14,4,68.4,67.7,65.5,0.0,53.9,Not Recommended
+S0175,William Santoso,46,39,4,3,84.8,81.7,70.2,0.0,63.7,Not Recommended
+S0176,Samuel Tan,42,42,0,0,100.0,72.7,74.2,0.0,63.9,Not Recommended
+S0177,Farhan Putri,55,42,10,3,76.4,54.7,69.2,0.0,51.0,Not Recommended
+S0178,Maya Hartono,49,41,4,4,83.7,73.7,70.8,0.0,60.4,Not Recommended
+S0179,Budi Santoso,44,41,3,0,93.2,78.0,71.5,0.0,64.1,Not Recommended
+S0180,Harry Wijaya,52,38,7,7,73.1,56.3,70.2,0.0,51.2,Not Recommended
+S0181,Zidan Wibowo,59,56,3,0,94.9,60.7,79.5,0.0,59.2,Not Recommended
+S0182,Olivia Tan,57,55,2,0,96.5,62.0,61.5,83.2,73.0,Borderline
+S0183,Tiffany Putri,53,38,11,4,71.7,59.3,63.5,0.0,50.8,Not Recommended
+S0184,Umar Saputra,57,41,3,13,71.9,72.3,61.2,75.2,70.6,Not Recommended
+S0185,Harry Santoso,47,43,1,3,91.5,76.0,70.8,0.0,62.9,Not Recommended
+S0186,Nathan Hartono,60,43,12,5,71.7,70.7,60.0,0.0,54.6,Not Recommended
+S0187,Budi Saputra,50,48,0,2,96.0,82.0,53.8,0.0,62.8,Not Recommended
+S0188,Olivia Wijaya,40,29,4,7,72.5,68.7,73.0,61.0,68.8,Not Recommended
+S0189,Samuel Setiawan,47,39,7,1,83.0,73.7,72.5,0.0,60.6,Not Recommended
+S0190,Harry Setiawan,51,47,3,1,92.2,67.3,74.0,0.0,60.2,Not Recommended
+S0191,Citra Putri,58,56,0,2,96.6,95.7,59.5,0.0,69.5,Borderline
+S0192,Samuel Lestari,51,35,15,1,68.6,53.3,67.0,72.8,63.0,Not Recommended
+S0193,William Tan,43,34,6,3,79.1,62.7,75.8,70.5,70.2,Borderline
+S0194,Rachel Hartono,42,30,11,1,71.4,60.0,83.2,0.0,54.9,Not Recommended
+S0195,Nathan Kurniawan,44,35,4,5,79.5,66.3,70.8,0.0,56.6,Not Recommended
+S0196,Citra Saputra,50,49,0,1,98.0,65.0,81.2,0.0,61.8,Not Recommended
+S0197,Yasmin Setiawan,56,54,1,1,96.4,71.0,79.2,0.0,63.5,Not Recommended
+S0198,Peter Pratama,55,41,7,7,74.5,80.0,77.5,0.0,62.4,Not Recommended
+S0199,Samuel Gunawan,54,47,1,6,87.0,73.0,62.8,0.0,59.2,Not Recommended
+S0200,Leo Gunawan,49,35,12,2,71.4,66.7,70.5,64.5,68.0,Not Recommended
+S0201,Farhan Lim,43,30,13,0,69.8,57.0,67.5,0.0,50.3,Not Recommended
+S0202,Vania Gunawan,50,38,10,2,76.0,71.7,58.0,0.0,55.5,Not Recommended
+S0203,Kayla Tan,45,45,0,0,100.0,58.0,60.5,0.0,55.3,Not Recommended
+S0204,Quinn Manurung,56,44,8,4,78.6,66.0,71.5,0.0,56.4,Not Recommended
+S0205,Olivia Gunawan,45,36,8,1,80.0,59.3,76.5,0.0,55.0,Not Recommended
+S0206,Tiffany Siregar,53,51,0,2,96.2,67.7,78.8,0.0,62.1,Not Recommended
+S0207,Grace Tan,52,41,2,9,78.8,73.3,72.8,0.0,59.6,Not Recommended
+S0208,William Hartono,60,55,3,2,91.7,59.7,74.5,71.2,71.4,Borderline
+S0209,Zidan Saputra,40,39,0,1,97.5,64.7,72.8,0.0,59.9,Not Recommended
+S0210,Aisyah Pratama,54,50,3,1,92.6,70.7,66.5,0.0,60.1,Not Recommended
+S0211,Olivia Wijaya,40,39,0,1,97.5,80.3,70.0,0.0,65.6,Borderline
+S0212,Jason Pratama,46,36,1,9,78.3,69.0,67.5,78.8,72.5,Borderline
+S0213,Peter Saputra,58,43,5,10,74.1,71.7,79.5,88.0,77.0,Not Recommended
+S0214,Grace Lestari,51,45,1,5,88.2,70.7,73.0,0.0,60.5,Not Recommended
+S0215,Citra Tan,54,40,4,10,74.1,65.0,75.2,0.0,55.9,Not Recommended
+S0216,Isabella Manurung,55,54,1,0,98.2,56.3,79.0,0.0,58.0,Not Recommended
+S0217,Samuel Wibowo,59,53,4,2,89.8,73.0,64.5,0.0,60.1,Not Recommended
+S0218,Olivia Pratama,52,39,5,8,75.0,74.0,81.8,0.0,61.0,Not Recommended
+S0219,Yasmin Pratama,51,49,2,0,96.1,66.3,68.5,0.0,59.4,Not Recommended
+S0220,William Saputra,45,44,1,0,97.8,58.0,64.8,71.0,69.9,Borderline
+S0221,Budi Lim,59,59,0,0,100.0,62.7,54.8,0.0,56.0,Not Recommended
+S0222,Maya Setiawan,44,35,1,8,79.5,78.3,69.0,0.0,61.0,Not Recommended
+S0223,Evelyn Pratama,47,41,0,6,87.2,76.7,51.5,0.0,58.4,Not Recommended
+S0224,Olivia Wijaya,45,36,2,7,80.0,45.0,71.0,0.0,48.2,Not Recommended
+S0225,Evelyn Gunawan,56,51,3,2,91.1,75.0,92.0,71.0,80.8,Recommended
+S0226,Zidan Tan,59,45,9,5,76.3,72.0,75.5,80.8,75.3,Borderline
+S0227,Umar Wijaya,52,49,1,2,94.2,67.3,81.5,0.0,62.1,Not Recommended
+S0228,Maya Lim,55,55,0,0,100.0,78.0,51.5,0.0,61.5,Not Recommended
+S0229,Rachel Putri,57,44,7,6,77.2,67.3,53.8,84.0,69.9,Borderline
+S0230,Vania Lestari,49,38,2,9,77.6,76.3,72.8,0.0,60.6,Not Recommended
+S0231,Nathan Wijaya,50,49,0,1,98.0,63.7,65.0,0.0,58.1,Not Recommended
+S0232,Olivia Santoso,51,35,15,1,68.6,61.0,65.5,0.0,51.2,Not Recommended
+S0233,Kayla Siregar,44,33,6,5,75.0,52.7,70.2,0.0,50.1,Not Recommended
+S0234,Nathan Santoso,57,55,2,0,96.5,79.3,76.5,0.0,66.3,Borderline
+S0235,Vania Siregar,55,51,3,1,92.7,64.7,77.8,0.0,60.0,Not Recommended
+S0236,Tiffany Manurung,53,51,1,1,96.2,79.0,84.0,0.0,67.6,Borderline
+S0237,Peter Lestari,45,32,9,4,71.1,71.3,75.8,75.0,72.9,Not Recommended
+S0238,Umar Tan,40,40,0,0,100.0,62.3,69.5,84.8,75.8,Recommended
+S0239,Zidan Hartono,49,35,4,10,71.4,75.3,68.5,0.0,58.1,Not Recommended
+S0240,Citra Hartono,47,41,1,5,87.2,60.7,72.8,0.0,56.3,Not Recommended
+S0241,Nathan Kurniawan,54,52,2,0,96.3,71.0,79.2,0.0,63.5,Not Recommended
+S0242,Grace Gunawan,56,42,9,5,75.0,73.3,76.8,0.0,59.7,Not Recommended
+S0243,Samuel Lim,43,34,8,1,79.1,68.0,81.2,0.0,59.3,Not Recommended
+S0244,Aisyah Manurung,51,36,14,1,70.6,75.7,88.0,0.0,62.0,Not Recommended
+S0245,Samuel Manurung,57,45,6,6,78.9,72.0,72.2,0.0,59.0,Not Recommended
+S0246,Xavier Hartono,43,41,2,0,95.3,54.3,59.8,0.0,52.7,Not Recommended
+S0247,Harry Setiawan,47,41,6,0,87.2,63.7,63.0,0.0,55.5,Not Recommended
+S0248,Yasmin Kurniawan,41,35,2,4,85.4,80.3,66.2,0.0,62.4,Not Recommended
+S0249,Umar Wijaya,51,37,7,7,72.5,85.0,57.2,0.0,59.9,Not Recommended
+S0250,Zidan Hartono,43,42,0,1,97.7,81.0,76.8,0.0,67.3,Borderline
+S0251,Evelyn Wijaya,46,44,2,0,95.7,62.7,67.8,73.2,72.4,Borderline
+S0252,Farhan Saputra,58,51,6,1,87.9,72.7,67.2,0.0,60.1,Not Recommended
+S0253,Quinn Lestari,45,40,1,4,88.9,79.0,55.8,0.0,60.5,Not Recommended
+S0254,Zidan Tan,46,45,0,1,97.8,54.0,69.5,65.5,68.2,Borderline
+S0255,Olivia Wijaya,41,37,2,2,90.2,81.7,59.8,0.0,62.7,Not Recommended
+S0256,Xavier Setiawan,57,47,9,1,82.5,83.3,62.2,0.0,62.3,Not Recommended
+S0257,Zidan Gunawan,57,44,5,8,77.2,66.0,77.2,0.0,57.3,Not Recommended
+S0258,Olivia Lim,49,43,4,2,87.8,71.7,61.2,0.0,58.5,Not Recommended
+S0259,Samuel Gunawan,48,36,2,10,75.0,71.7,73.2,0.0,58.3,Not Recommended
+S0260,Harry Hartono,53,38,8,7,71.7,90.7,73.2,0.0,65.3,Not Recommended
+S0261,Tiffany Saputra,60,46,11,3,76.7,77.0,56.8,0.0,57.5,Not Recommended
+S0262,William Tan,44,33,2,9,75.0,79.7,68.2,69.5,74.4,Borderline
+S0263,Budi Putri,50,42,6,2,84.0,69.7,75.8,0.0,59.8,Not Recommended
+S0264,Harry Lestari,55,42,9,4,76.4,51.3,65.5,0.0,48.9,Not Recommended
+S0265,Leo Setiawan,60,50,10,0,83.3,65.7,59.2,79.0,70.6,Borderline
+S0266,Samuel Kurniawan,53,49,3,1,92.5,73.3,65.5,0.0,60.9,Not Recommended
+S0267,Dimas Manurung,42,39,0,3,92.9,81.7,65.0,0.0,64.3,Not Recommended
+S0268,Budi Kurniawan,52,52,0,0,100.0,83.0,82.5,0.0,69.7,Borderline
+S0269,Harry Manurung,51,49,1,1,96.1,70.7,59.5,71.5,73.7,Borderline
+S0270,Rachel Lestari,50,35,2,13,70.0,76.3,74.2,0.0,59.4,Not Recommended
+S0271,Isabella Saputra,54,48,6,0,88.9,80.3,70.8,0.0,64.1,Not Recommended
+S0272,Grace Setiawan,42,41,1,0,97.6,64.0,68.0,0.0,58.7,Not Recommended
+S0273,Zidan Lim,46,38,3,5,82.6,74.3,71.2,0.0,60.5,Not Recommended
+S0274,Grace Wijaya,55,46,5,4,83.6,71.3,80.5,0.0,61.3,Not Recommended
+S0275,Harry Lim,49,44,4,1,89.8,76.0,70.8,81.0,78.7,Recommended
+S0276,Evelyn Santoso,58,44,9,5,75.9,78.0,70.8,0.0,60.5,Not Recommended
+S0277,Dimas Setiawan,55,48,0,7,87.3,83.7,59.5,0.0,62.8,Not Recommended
+S0278,Zidan Siregar,41,29,10,2,70.7,54.7,68.8,0.0,49.8,Not Recommended
+S0279,Farhan Tan,54,37,3,14,68.5,73.7,63.2,0.0,55.8,Not Recommended
+S0280,Quinn Wijaya,45,38,7,0,84.4,86.0,72.2,0.0,65.7,Borderline
+S0281,Yasmin Lim,40,34,1,5,85.0,72.0,74.5,73.0,75.3,Recommended
+S0282,Quinn Saputra,44,44,0,0,100.0,67.7,67.8,79.5,76.5,Recommended
+S0283,Quinn Tan,45,44,1,0,97.8,58.7,82.2,0.0,59.5,Not Recommended
+S0284,Peter Manurung,42,39,2,1,92.9,57.3,47.8,0.0,51.1,Not Recommended
+S0285,Peter Kurniawan,48,35,5,8,72.9,70.0,71.0,0.0,56.8,Not Recommended
+S0286,Tiffany Santoso,60,47,0,13,78.3,73.7,62.0,0.0,57.5,Not Recommended
+S0287,Umar Wibowo,52,45,3,4,86.5,56.3,66.2,0.0,53.1,Not Recommended
+S0288,Tiffany Pratama,53,39,11,3,73.6,78.3,71.2,0.0,60.3,Not Recommended
+S0289,Nathan Wijaya,43,30,3,10,69.8,69.0,84.2,0.0,58.4,Not Recommended
+S0290,Umar Lestari,55,40,4,11,72.7,66.3,60.0,0.0,53.1,Not Recommended
+S0291,Nathan Hartono,58,47,8,3,81.0,68.3,84.0,81.5,76.6,Borderline
+S0292,Maya Gunawan,54,37,0,17,68.5,56.0,68.8,81.8,66.2,Not Recommended
+S0293,Kayla Setiawan,50,38,6,6,76.0,57.7,68.5,0.0,52.0,Not Recommended
+S0294,Peter Wijaya,44,37,1,6,84.1,63.3,73.0,0.0,56.7,Not Recommended
+S0295,Dimas Kurniawan,47,44,0,3,93.6,75.7,61.0,0.0,61.2,Not Recommended
+S0296,Rachel Putri,43,31,5,7,72.1,79.0,75.0,0.0,61.0,Not Recommended
+S0297,Vania Wijaya,51,44,2,5,86.3,75.7,67.2,0.0,61.0,Not Recommended
+S0298,Yasmin Gunawan,52,40,10,2,76.9,69.7,64.0,0.0,56.1,Not Recommended
+S0299,Jason Lim,44,31,8,5,70.5,83.7,60.0,0.0,59.6,Not Recommended
+S0300,Evelyn Setiawan,58,40,5,13,69.0,72.0,71.8,75.5,72.1,Not Recommended
+S0301,Leo Manurung,54,48,5,1,88.9,63.0,60.8,0.0,55.1,Not Recommended
+S0302,Samuel Saputra,46,42,1,3,91.3,74.7,67.5,0.0,61.6,Not Recommended
+S0303,Tiffany Setiawan,53,51,0,2,96.2,81.0,87.0,0.0,69.0,Borderline
+S0304,Vania Manurung,42,30,2,10,71.4,77.7,79.0,0.0,61.2,Not Recommended
+S0305,Isabella Kurniawan,43,39,3,1,90.7,76.7,55.2,0.0,59.9,Not Recommended
+S0306,Farhan Manurung,51,48,2,1,94.1,53.7,73.0,0.0,54.9,Not Recommended
+S0307,Citra Santoso,44,33,4,7,75.0,74.7,67.0,0.0,58.3,Not Recommended
+S0308,Xavier Pratama,60,44,7,9,73.3,54.3,84.2,0.0,53.2,Not Recommended
+S0309,Kayla Santoso,57,48,0,9,84.2,88.0,64.5,80.2,81.0,Borderline
+S0310,Yasmin Wibowo,49,40,8,1,81.6,68.7,62.8,0.0,56.4,Not Recommended
+S0311,Farhan Siregar,59,57,0,2,96.6,64.3,76.2,0.0,60.3,Not Recommended
+S0312,Isabella Hartono,52,45,0,7,86.5,63.0,64.0,0.0,55.3,Not Recommended
+S0313,Olivia Gunawan,47,47,0,0,100.0,70.3,70.5,0.0,62.2,Not Recommended
+S0314,Dimas Lim,43,33,7,3,76.7,86.0,71.5,0.0,64.0,Not Recommended
+S0315,Vania Wibowo,60,44,16,0,73.3,56.0,81.2,0.0,53.3,Not Recommended
+S0316,Budi Saputra,40,33,5,2,82.5,61.0,71.5,0.0,55.2,Not Recommended
+S0317,Grace Tan,44,36,6,2,81.8,80.0,79.2,0.0,64.2,Not Recommended
+S0318,Jason Lim,51,40,7,4,78.4,62.3,80.8,0.0,56.8,Not Recommended
+S0319,Nathan Santoso,42,29,9,4,69.0,78.0,63.2,83.0,74.2,Not Recommended
+S0320,Harry Pratama,42,29,4,9,69.0,64.0,71.0,93.8,72.4,Not Recommended
+S0321,Citra Gunawan,46,32,14,0,69.6,65.3,74.5,0.0,54.9,Not Recommended
+S0322,Olivia Lestari,41,40,1,0,97.6,90.7,68.8,0.0,69.6,Borderline
+S0323,Samuel Gunawan,56,48,8,0,85.7,69.0,71.8,0.0,59.1,Not Recommended
+S0324,Dimas Gunawan,53,50,3,0,94.3,84.7,86.5,0.0,70.0,Borderline
+S0325,Olivia Manurung,42,39,1,2,92.9,76.0,90.8,0.0,67.1,Borderline
+S0326,Dimas Saputra,48,35,4,9,72.9,63.7,61.8,0.0,52.4,Not Recommended
+S0327,Citra Gunawan,42,37,1,4,88.1,66.7,46.5,0.0,53.6,Not Recommended
+S0328,Kayla Siregar,44,38,2,4,86.4,72.3,75.8,64.2,74.2,Borderline
+S0329,Dimas Pratama,52,38,4,10,73.1,79.0,71.8,0.0,60.6,Not Recommended
+S0330,Leo Kurniawan,53,44,0,9,83.0,80.3,67.2,0.0,62.2,Not Recommended
+S0331,Evelyn Tan,47,34,6,7,72.3,95.0,58.0,0.0,64.1,Not Recommended
+S0332,Yasmin Siregar,43,37,4,2,86.0,70.7,69.8,0.0,59.4,Not Recommended
+S0333,Peter Hartono,59,42,9,8,71.2,76.3,81.8,0.0,61.1,Not Recommended
+S0334,Samuel Setiawan,45,32,0,13,71.1,52.7,72.2,0.0,49.7,Not Recommended
+S0335,Kayla Santoso,44,41,0,3,93.2,79.3,63.2,0.0,63.0,Not Recommended
+S0336,Umar Tan,45,38,5,2,84.4,76.0,49.5,74.5,72.1,Borderline
+S0337,Quinn Wijaya,56,55,1,0,98.2,75.3,73.2,0.0,64.4,Not Recommended
+S0338,Budi Lim,45,36,2,7,80.0,86.7,69.2,0.0,64.5,Not Recommended
+S0339,Tiffany Wibowo,48,36,12,0,75.0,66.7,77.2,0.0,57.1,Not Recommended
+S0340,Rachel Siregar,40,33,6,1,82.5,61.3,61.8,0.0,53.4,Not Recommended
+S0341,Umar Saputra,48,35,4,9,72.9,69.0,78.2,0.0,57.8,Not Recommended
+S0342,Evelyn Putri,58,42,15,1,72.4,64.0,77.0,0.0,55.5,Not Recommended
+S0343,William Wijaya,54,53,1,0,98.1,89.0,70.8,0.0,69.4,Borderline
+S0344,Harry Kurniawan,41,35,6,0,85.4,74.7,74.0,0.0,61.8,Not Recommended
+S0345,Tiffany Santoso,58,45,5,8,77.6,84.7,75.5,0.0,64.5,Not Recommended
+S0346,Nathan Siregar,45,35,1,9,77.8,77.3,82.8,0.0,63.0,Not Recommended
+S0347,Zidan Setiawan,58,43,7,8,74.1,84.7,75.2,0.0,63.7,Not Recommended
+S0348,Dimas Pratama,56,39,1,16,69.6,52.7,88.0,0.0,52.6,Not Recommended
+S0349,Xavier Manurung,40,31,0,9,77.5,74.0,57.2,0.0,56.5,Not Recommended
+S0350,Kayla Wijaya,55,49,3,3,89.1,81.0,74.8,0.0,65.2,Borderline
+S0351,Jason Setiawan,44,32,0,12,72.7,72.0,74.5,0.0,58.2,Not Recommended
+S0352,Tiffany Kurniawan,57,52,1,4,91.2,68.0,67.2,0.0,58.9,Not Recommended
+S0353,Umar Siregar,50,42,6,2,84.0,79.3,76.2,0.0,63.8,Not Recommended
+S0354,Xavier Setiawan,50,43,1,6,86.0,64.0,55.2,79.0,69.6,Borderline
+S0355,Nathan Pratama,58,51,1,6,87.9,75.0,77.2,0.0,63.0,Not Recommended
+S0356,Farhan Saputra,56,40,5,11,71.4,74.3,67.2,0.0,57.4,Not Recommended
+S0357,Evelyn Santoso,47,33,6,8,70.2,89.0,75.5,68.2,78.4,Not Recommended
+S0358,Quinn Siregar,42,36,6,0,85.7,78.7,74.2,0.0,63.5,Not Recommended
+S0359,Vania Lim,49,43,2,4,87.8,88.0,73.0,0.0,67.4,Borderline
+S0360,Evelyn Santoso,42,37,3,2,88.1,82.7,67.8,0.0,64.3,Not Recommended
+S0361,Zidan Lestari,40,33,3,4,82.5,66.0,66.0,0.0,56.1,Not Recommended
+S0362,Nathan Lim,49,43,5,1,87.8,53.3,88.8,0.0,56.6,Not Recommended
+S0363,Yasmin Kurniawan,59,48,7,4,81.4,52.0,59.8,0.0,49.0,Not Recommended
+S0364,Jason Siregar,51,50,0,1,98.0,59.0,57.2,83.2,71.3,Borderline
+S0365,Samuel Hartono,57,46,2,9,80.7,78.3,89.0,0.0,65.3,Borderline
+S0366,Quinn Pratama,40,34,0,6,85.0,63.7,65.5,0.0,55.6,Not Recommended
+S0367,Zidan Wibowo,47,43,0,4,91.5,66.0,70.2,68.2,72.4,Borderline
+S0368,Peter Manurung,50,35,12,3,70.0,72.3,80.8,0.0,59.1,Not Recommended
+S0369,Quinn Manurung,49,37,3,9,75.5,66.3,65.8,80.5,70.9,Borderline
+S0370,Isabella Hartono,56,46,6,4,82.1,59.3,70.0,0.0,54.1,Not Recommended
+S0371,Olivia Lestari,55,39,4,12,70.9,68.7,66.5,68.8,68.7,Not Recommended
+S0372,Maya Pratama,48,35,0,13,72.9,85.7,78.0,0.0,64.5,Not Recommended
+S0373,Leo Saputra,47,45,2,0,95.7,85.7,73.2,0.0,68.1,Borderline
+S0374,Umar Lim,51,49,2,0,96.1,74.0,67.5,78.5,78.0,Recommended
+S0375,Peter Kurniawan,42,38,0,4,90.5,64.7,71.2,0.0,58.2,Not Recommended
+S0376,Tiffany Putri,56,43,10,3,76.8,84.0,80.2,73.2,79.6,Borderline
+S0377,Evelyn Pratama,52,38,9,5,73.1,77.7,61.2,78.8,73.7,Not Recommended
+S0378,Harry Tan,58,41,13,4,70.7,69.7,70.8,0.0,56.2,Not Recommended
+S0379,Umar Siregar,44,33,4,7,75.0,75.7,73.2,0.0,59.9,Not Recommended
+S0380,Tiffany Pratama,48,43,3,2,89.6,79.7,64.2,82.2,79.1,Recommended
+S0381,Harry Kurniawan,50,45,3,2,90.0,59.3,61.0,0.0,53.9,Not Recommended
+S0382,Tiffany Lim,48,40,1,7,83.3,61.0,65.8,0.0,54.2,Not Recommended
+S0383,Vania Setiawan,46,34,12,0,73.9,75.3,68.5,0.0,58.6,Not Recommended
+S0384,Quinn Pratama,58,43,4,11,74.1,93.0,69.0,0.0,65.8,Not Recommended
+S0385,Budi Setiawan,43,32,7,4,74.4,71.7,75.0,86.5,75.9,Not Recommended
+S0386,Aisyah Lim,54,47,6,1,87.0,87.7,70.5,74.8,81.5,Recommended
+S0387,Vania Setiawan,43,38,2,3,88.4,76.3,62.0,75.0,75.6,Recommended
+S0388,Evelyn Putri,46,39,4,3,84.8,79.7,62.8,0.0,61.4,Not Recommended
+S0389,Farhan Manurung,54,45,1,8,83.3,72.3,76.8,0.0,60.9,Not Recommended
+S0390,Farhan Siregar,42,31,10,1,73.8,75.7,84.8,0.0,62.0,Not Recommended
+S0391,Budi Tan,49,35,3,11,71.4,59.0,49.0,88.0,65.3,Not Recommended
+S0392,Budi Lim,50,39,1,10,78.0,59.3,57.0,80.5,66.8,Borderline
+S0393,Peter Tan,47,43,3,1,91.5,70.0,66.8,0.0,59.7,Not Recommended
+S0394,Leo Manurung,56,40,9,7,71.4,51.0,76.5,0.0,50.0,Not Recommended
+S0395,Dimas Siregar,48,38,0,10,79.2,66.3,61.8,0.0,54.7,Not Recommended
+S0396,Olivia Lestari,52,50,2,0,96.2,51.3,53.2,74.0,65.2,Borderline
+S0397,William Hartono,57,46,1,10,80.7,75.7,75.5,77.5,77.0,Borderline
+S0398,Xavier Gunawan,54,40,12,2,74.1,56.7,80.5,0.0,53.6,Not Recommended
+S0399,Rachel Tan,44,31,0,13,70.5,77.7,71.2,0.0,59.4,Not Recommended
+S0400,Vania Tan,41,41,0,0,100.0,63.3,81.5,0.0,61.6,Not Recommended
+S0401,Nathan Santoso,44,33,6,5,75.0,60.3,58.8,80.0,66.9,Borderline
+S0402,Xavier Manurung,51,37,9,5,72.5,89.3,71.0,0.0,64.4,Not Recommended
+S0403,Umar Siregar,58,48,1,9,82.8,84.7,72.8,0.0,65.0,Borderline
+S0404,Maya Lim,40,29,3,8,72.5,73.3,67.5,0.0,57.3,Not Recommended
+S0405,Vania Siregar,60,56,1,3,93.3,71.0,62.2,0.0,59.5,Not Recommended
+S0406,Harry Siregar,42,42,0,0,100.0,73.0,71.5,0.0,63.5,Not Recommended
+S0407,Budi Wibowo,43,30,7,6,69.8,62.3,69.0,0.0,52.7,Not Recommended
+S0408,Leo Hartono,41,30,9,2,73.2,56.0,55.2,0.0,48.1,Not Recommended
+S0409,Leo Gunawan,53,49,3,1,92.5,70.7,78.8,0.0,62.5,Not Recommended
+S0410,Dimas Putri,40,34,5,1,85.0,71.3,71.2,84.8,76.7,Recommended
+S0411,Rachel Wijaya,53,42,5,6,79.2,57.3,88.0,0.0,56.4,Not Recommended
+S0412,Grace Wibowo,46,46,0,0,100.0,67.7,74.2,75.2,77.0,Recommended
+S0413,Dimas Santoso,48,41,7,0,85.4,68.0,66.2,67.2,71.0,Borderline
+S0414,Olivia Wijaya,44,30,9,5,68.2,58.0,72.0,76.0,66.4,Not Recommended
+S0415,Citra Pratama,59,48,10,1,81.4,89.0,74.8,59.8,78.8,Borderline
+S0416,William Kurniawan,49,49,0,0,100.0,72.7,77.0,0.0,64.5,Not Recommended
+S0417,Dimas Saputra,57,54,0,3,94.7,87.0,79.2,67.0,83.0,Recommended
+S0418,Aisyah Lim,42,33,6,3,78.6,56.3,62.2,83.5,67.4,Borderline
+S0419,Evelyn Wibowo,44,36,3,5,81.8,61.7,49.2,0.0,50.9,Not Recommended
+S0420,William Kurniawan,60,58,0,2,96.7,85.7,76.0,0.0,68.8,Borderline
+S0421,Samuel Wijaya,60,59,0,1,98.3,77.3,79.2,0.0,66.4,Borderline
+S0422,Olivia Hartono,52,47,3,2,90.4,73.7,58.8,0.0,59.3,Not Recommended
+S0423,Umar Wibowo,57,54,2,1,94.7,74.0,77.0,0.0,63.9,Not Recommended
+S0424,Budi Manurung,58,56,1,1,96.6,79.0,56.2,0.0,62.2,Not Recommended
+S0425,Farhan Santoso,52,44,2,6,84.6,64.7,72.0,0.0,57.2,Not Recommended
+S0426,Quinn Lestari,40,33,3,4,82.5,61.7,58.5,0.0,52.9,Not Recommended
+S0427,Umar Pratama,40,40,0,0,100.0,87.7,66.0,84.2,85.1,Recommended
+S0428,Tiffany Pratama,41,40,1,0,97.6,74.7,63.0,0.0,62.0,Not Recommended
+S0429,Samuel Wibowo,56,50,6,0,89.3,77.0,76.5,0.0,64.0,Not Recommended
+S0430,Xavier Lestari,58,47,2,9,81.0,57.0,59.2,0.0,50.8,Not Recommended
+S0431,Citra Putri,43,33,10,0,76.7,76.7,78.5,0.0,61.7,Not Recommended
+S0432,Nathan Wibowo,47,40,0,7,85.1,59.0,80.2,0.0,56.7,Not Recommended
+S0433,Jason Setiawan,47,44,2,1,93.6,65.3,65.5,0.0,57.9,Not Recommended
+S0434,Maya Tan,45,33,3,9,73.3,79.0,67.0,0.0,59.7,Not Recommended
+S0435,Farhan Hartono,58,50,5,3,86.2,54.7,90.8,0.0,57.3,Not Recommended
+S0436,Kayla Wibowo,58,40,11,7,69.0,71.7,78.0,75.2,73.1,Not Recommended
+S0437,Kayla Kurniawan,58,58,0,0,100.0,79.0,73.8,74.8,81.3,Recommended
+S0438,Quinn Pratama,58,46,12,0,79.3,81.0,75.2,0.0,63.3,Not Recommended
+S0439,Dimas Tan,55,55,0,0,100.0,57.7,76.0,76.2,73.5,Borderline
+S0440,Budi Tan,45,38,0,7,84.4,91.0,61.0,0.0,65.5,Borderline
+S0441,Farhan Manurung,42,29,3,10,69.0,81.0,83.2,75.5,77.9,Not Recommended
+S0442,Grace Siregar,59,48,0,11,81.4,91.0,73.0,0.0,67.3,Borderline
+S0443,Peter Lestari,56,54,0,2,96.4,71.3,60.0,80.8,76.0,Recommended
+S0444,Maya Pratama,50,41,2,7,82.0,53.0,69.8,0.0,51.6,Not Recommended
+S0445,Leo Putri,50,40,5,5,80.0,62.7,74.2,0.0,55.9,Not Recommended
+S0446,Umar Setiawan,41,28,2,11,68.3,44.0,60.0,0.0,43.3,Not Recommended
+S0447,Dimas Gunawan,58,44,12,2,75.9,65.7,83.0,0.0,58.1,Not Recommended
+S0448,Yasmin Gunawan,43,43,0,0,100.0,65.0,81.0,0.0,62.2,Not Recommended
+S0449,Samuel Pratama,42,34,6,2,81.0,81.3,52.5,0.0,59.2,Not Recommended
+S0450,Citra Gunawan,58,43,10,5,74.1,62.0,71.2,0.0,53.9,Not Recommended
+S0451,Vania Wibowo,49,44,1,4,89.8,71.0,80.0,0.0,62.4,Not Recommended
+S0452,Leo Siregar,45,42,3,0,93.3,56.0,59.0,0.0,52.9,Not Recommended
+S0453,Grace Wibowo,60,57,2,1,95.0,64.7,60.5,0.0,57.0,Not Recommended
+S0454,Budi Santoso,45,42,2,1,93.3,65.0,71.0,0.0,58.9,Not Recommended
+S0455,Evelyn Wibowo,47,37,6,4,78.7,69.7,68.0,73.5,71.9,Borderline
+S0456,Farhan Gunawan,49,43,1,5,87.8,84.0,72.0,0.0,65.6,Borderline
+S0457,Quinn Pratama,45,42,0,3,93.3,73.3,70.5,0.0,62.1,Not Recommended
+S0458,Peter Manurung,58,52,6,0,89.7,68.3,78.2,0.0,60.9,Not Recommended
+S0459,Dimas Gunawan,58,41,5,12,70.7,58.7,71.8,0.0,52.0,Not Recommended
+S0460,Umar Putri,59,51,3,5,86.4,77.3,83.2,69.8,78.8,Recommended
+S0461,Samuel Saputra,60,60,0,0,100.0,60.3,64.2,0.0,57.0,Not Recommended
+S0462,Quinn Setiawan,55,42,5,8,76.4,85.0,65.2,0.0,62.3,Not Recommended
+S0463,Harry Putri,42,32,5,5,76.2,73.7,75.0,0.0,59.7,Not Recommended
+S0464,Kayla Gunawan,50,40,10,0,80.0,64.3,60.0,70.2,67.8,Borderline
+S0465,Nathan Pratama,42,42,0,0,100.0,59.3,87.5,78.5,76.9,Recommended
+S0466,William Santoso,54,37,8,9,68.5,66.7,67.8,0.0,53.9,Not Recommended
+S0467,Peter Pratama,46,35,11,0,76.1,91.7,62.5,0.0,64.4,Not Recommended
+S0468,Rachel Lim,42,34,4,4,81.0,70.7,67.2,76.8,73.3,Borderline
+S0469,Vania Setiawan,43,41,0,2,95.3,63.7,75.8,74.0,74.5,Borderline
+S0470,Harry Tan,41,34,7,0,82.9,94.7,65.5,76.0,82.8,Borderline
+S0471,William Saputra,53,42,6,5,79.2,87.3,60.2,0.0,62.8,Not Recommended
+S0472,Rachel Lestari,55,50,2,3,90.9,67.7,74.8,0.0,60.2,Not Recommended
+S0473,Vania Pratama,57,51,0,6,89.5,81.7,50.8,0.0,60.7,Not Recommended
+S0474,Yasmin Siregar,55,45,2,8,81.8,46.0,55.8,0.0,45.9,Not Recommended
+S0475,William Wijaya,54,39,1,14,72.2,64.7,61.5,0.0,52.6,Not Recommended
+S0476,Xavier Hartono,49,34,10,5,69.4,71.3,67.8,0.0,56.0,Not Recommended
+S0477,Isabella Lestari,48,36,1,11,75.0,68.0,72.8,0.0,56.8,Not Recommended
+S0478,Xavier Wibowo,50,40,6,4,80.0,75.7,70.0,0.0,60.3,Not Recommended
+S0479,Quinn Saputra,45,42,0,3,93.3,81.7,58.0,0.0,62.9,Not Recommended
+S0480,Kayla Kurniawan,57,41,10,6,71.9,72.0,75.0,0.0,58.2,Not Recommended
+S0481,Aisyah Pratama,59,56,0,3,94.9,82.3,50.5,0.0,62.0,Not Recommended
+S0482,Peter Setiawan,53,42,9,2,79.2,50.0,67.2,79.0,65.1,Borderline
+S0483,Umar Putri,53,42,0,11,79.2,75.3,54.8,0.0,56.9,Not Recommended
+S0484,Rachel Kurniawan,43,35,3,5,81.4,51.7,69.8,70.2,65.0,Borderline
+S0485,Budi Manurung,46,38,8,0,82.6,74.7,86.8,0.0,63.8,Not Recommended
+S0486,Jason Lestari,57,47,10,0,82.5,71.0,78.8,72.5,75.2,Borderline
+S0487,Tiffany Wijaya,49,43,1,5,87.8,93.7,68.5,0.0,68.7,Borderline
+S0488,Rachel Pratama,43,30,6,7,69.8,75.0,76.8,0.0,59.3,Not Recommended
+S0489,Olivia Tan,58,57,1,0,98.3,59.0,77.2,0.0,58.7,Not Recommended
+S0490,Xavier Hartono,44,30,5,9,68.2,60.7,80.2,0.0,54.0,Not Recommended
+S0491,Xavier Lim,40,34,0,6,85.0,61.3,69.0,0.0,55.3,Not Recommended
+S0492,Farhan Wibowo,49,49,0,0,100.0,82.7,74.2,71.2,82.2,Recommended
+S0493,Citra Gunawan,43,30,3,10,69.8,57.0,73.0,0.0,51.4,Not Recommended
+S0494,Kayla Lestari,45,41,2,2,91.1,72.7,78.2,69.2,76.8,Recommended
+S0495,Harry Hartono,42,36,6,0,85.7,61.0,64.2,0.0,54.4,Not Recommended
+S0496,Xavier Wibowo,43,34,6,3,79.1,64.3,81.8,0.0,57.9,Not Recommended
+S0497,William Saputra,55,53,2,0,96.4,66.3,69.2,0.0,59.6,Not Recommended
+S0498,Jason Santoso,48,35,10,3,72.9,74.0,81.2,69.5,74.3,Not Recommended
+S0499,Yasmin Tan,57,51,1,5,89.5,73.3,85.2,84.0,81.1,Recommended
+S0500,Tiffany Saputra,51,47,2,2,92.2,67.0,56.2,0.0,56.5,Not Recommended
